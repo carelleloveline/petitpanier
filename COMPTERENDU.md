@@ -30,7 +30,7 @@ Systèmes utilisés : Windows, Docker Desktop
 
 
 
-1.3 : Une image est un modèle en lecture seule, stocké sur mon PC, qui contient tout ce qu'il faut pour lancer un programme (ici nginx). Un conteneur est une instance de cette image en cours d'exécution : il est créé à partir de l'image, il a un nom, des logs et on peut entrer dedans. Après docker rm, le conteneur essai a disparu de docker ps -a, mais l'image nginx:alpine est toujours là dans docker image ls. On peut donc créer autant de conteneurs qu'on veut à partir d'une même image, et supprimer un conteneur ne supprime pas l'image.
+1.3 : Une image est un modèle en lecture seule, stocké sur mon PC, qui contient tout ce qu'il faut pour lancer un programme (ici nginx). Un conteneur est une instance de cette image en cours d'exécution : il est créé à partir de l'image, il a un nom, des logs et on peut entrer dedans. Après docker rm, le conteneur essai a disparu de docker ps -a, mais l'image nginx:alpine est toujours présent dans docker image ls. On peut donc créer autant de conteneurs qu'on veut à partir d'une même image, et supprimer un conteneur ne supprime pas l'image.
 
 
 
